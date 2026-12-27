@@ -1,0 +1,51 @@
+
+/* ---Share Style--- */
+.work-sans {
+  font-family: "Work Sans", sans-serif;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    max-width: 1232px;
+    margin: 0 auto;
+}
+
+:root{
+    --text-color: #3A3A3A;
+}
+
+
+/* ---Main Style --- */
+
+/* --- Navbar --- */
+.navbar{
+    max-width: 1200px;
+    width: 95%;
+    margin: 0 auto;
+    margin-top: 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .brand-name{
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+.navbar .menu{
+    display: flex;
+    list-style-type: none;
+    gap: 34px;
+}
+.menu a{
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 1rem;
+}
+
+
+
